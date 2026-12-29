@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/shuriken/base",
+  "textures": {
+    "layer0": "odyssey:item/weapon/shuriken/base_anodized_titanium"
+  }
+}

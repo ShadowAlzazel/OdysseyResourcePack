@@ -47,6 +47,7 @@ ITEM_DEFINITIONS = {
         # Misc
         "ancient_tablet", "blazing_rocket", "explosive_arrow", "irradiated_fruit",
         "shadow_trial_key", "crystalline_potion",
+        "fish_bones", "sculk_pointer", "soul_omamori", "soul_spice", "totem_of_vexing",
         # Smithing
         "imperial_armor_trim_smithing_template", "voyager_armor_trim_smithing_template",
         "leaf_armor_trim_smithing_template", "danger_armor_trim_smithing_template",
@@ -74,7 +75,7 @@ ITEM_DEFINITIONS = {
         "dog_milk_bone", "dog_sizzle_crisp", "dog_spinach", "earl_lily_boba_tea",
         "fish_n_chips", "french_toast", "fruit_bowl", "green_apple", "matcha_melon_boba_tea",
         "oolong_orchid_boba_tea", "salmon_nigiri", "salmon_roll", "shoyu_ramen",
-        "spider_eye_boba", "thai_tulip_boba_tea",
+        "spider_eye_boba", "thai_tulip_boba_tea", "tonkotsu_ramen",
     ],
     "fish": [
         "anchovy",
@@ -144,6 +145,7 @@ ITEM_MODELS = {
         # Misc
         "ancient_tablet", "blazing_rocket", "explosive_arrow", "irradiated_fruit",
         "shadow_trial_key", "crystalline_potion", "scroll_open", "scroll_closed",
+        "fish_bones", "sculk_pointer", "soul_omamori", "soul_spice", "totem_of_vexing",
         # Smithing
         "imperial_armor_trim_smithing_template", "voyager_armor_trim_smithing_template",
         "leaf_armor_trim_smithing_template", "danger_armor_trim_smithing_template",
@@ -171,7 +173,7 @@ ITEM_MODELS = {
         "dog_milk_bone", "dog_sizzle_crisp", "dog_spinach", "earl_lily_boba_tea",
         "fish_n_chips", "french_toast", "fruit_bowl", "green_apple", "matcha_melon_boba_tea",
         "oolong_orchid_boba_tea", "salmon_nigiri", "salmon_roll", "shoyu_ramen",
-        "spider_eye_boba", "thai_tulip_boba_tea",
+        "spider_eye_boba", "thai_tulip_boba_tea", "tonkotsu_ramen",
     ],
     
     "fish": [
