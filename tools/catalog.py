@@ -52,6 +52,7 @@ ODYSSEY_ARMOR_MATERIALS = [
     "anodized_titanium",
     "silver",
     "crystal_alloy",
+    "spectreglass",
 ]
 
 ARMOR_SLOTS = ["chestplate", "leggings", "boots", "helmet"]
@@ -286,6 +287,7 @@ GENERIC_ITEMS = [
     "silver_nugget",
     "soul_quartz",
     "soul_steel_ingot",
+    "spectreglass",
     "sulfur_powder",
     "titanium_ingot",
     "warden_entrails",
