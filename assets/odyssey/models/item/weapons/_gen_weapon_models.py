@@ -109,6 +109,11 @@ MODELED_WEAPONS = [
     "battlesaw"
 ]
 
+FLAT_WEAPONS = [
+    # One recolored texture
+    "shuriken"
+]
+
 WEAPON_PARTS = {
     "chakram": [ ["blade"], ["handle"], ["hilt"], ["pommel"]],
     "claymore": [ ALL_BLADES, ["handle"], ALL_HILTS, ALL_POMMELS],
@@ -190,6 +195,18 @@ def generate_trim_file(trim_name: str, material: str, weapon_name: str):
         f.write(text) 
 
 
+# Generate the flat recolored model json
+def generate_flat_variant_file(material: str, weapon_name: str):
+    json_obj = {
+        "parent": f'odyssey:item/weapons/{weapon_name}/base',
+        "textures": {
+            "layer0": f'odyssey:item/weapon/{weapon_name}/base_{material}'
+        }
+    }
+    with open(f'{weapon_name}/variants/{material}.json', 'w') as f:
+        f.write(json.dumps(json_obj, indent=2))
+
+
 # Generate the 3d model json
 def generate_variant_file( material: str, weapon_name: str):
     filename = f'{weapon_name}/variants/{material}.json'
@@ -260,6 +277,12 @@ def populate_files():
         # Generate the files based on material
         for material in MATERIALS:
             generate_variant_file(material, weapon)
+
+    # Loop through all flat weapons
+    for weapon in FLAT_WEAPONS:
+        os.makedirs(f'{weapon}/variants', exist_ok=True)
+        for material in MATERIALS:
+            generate_flat_variant_file(material, weapon)
 
 # Main
 def main():

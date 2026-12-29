@@ -446,7 +446,7 @@
         "odyssey:item/weapon/arm_blade/texture",
         "odyssey:item/equipment/buckler/texture",
 
-        "odyssey:item/weapon/shuriken_base"
+        "odyssey:item/weapon/shuriken/base"
       ],
       "palette_key": "odyssey:colormap/weapon_palettes/base_weapon_palette",
       "permutations": {

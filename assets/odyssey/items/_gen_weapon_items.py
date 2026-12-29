@@ -113,7 +113,9 @@ COMPOSITE_WEAPONS = [
 MODELED_WEAPONS = [
     # 3D modeled
     "arm_blade",
-    "battlesaw"
+    "battlesaw",
+    # Flat, one recolored texture
+    "shuriken"
 ]
 
 WEAPON_PARTS = {

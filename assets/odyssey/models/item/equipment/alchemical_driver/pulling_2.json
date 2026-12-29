@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/equipment/alchemical_driver/standby",
+  "textures": {
+    "layer0": "odyssey:item/equipment/alchemical_driver/pulling_2"
+  }
+}

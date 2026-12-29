@@ -1,0 +1,58 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "odyssey:item/equipment/alchemical_driver/potions",
+        "tints": [
+          {
+            "type": "minecraft:potion",
+            "default": -13083194
+          }
+        ]
+      },
+      {
+        "type": "minecraft:condition",
+        "property": "minecraft:using_item",
+        "on_true": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:crossbow/pull",
+          "entries": [
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "odyssey:item/equipment/alchemical_driver/pulling_2"
+              },
+              "threshold": 0.58
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "odyssey:item/equipment/alchemical_driver/standby"
+          }
+        },
+        "on_false": {
+          "type": "minecraft:select",
+          "property": "minecraft:charge_type",
+          "cases": [
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "odyssey:item/equipment/alchemical_driver/pulling_2"
+              },
+              "when": [
+                "arrow",
+                "rocket"
+              ]
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "odyssey:item/equipment/alchemical_driver/standby"
+          }
+        }
+      }
+    ]
+  }
+}
