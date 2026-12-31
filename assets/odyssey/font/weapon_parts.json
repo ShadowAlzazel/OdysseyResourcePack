@@ -3,7 +3,9 @@
     {
       "type": "space",
       "advances": {
-        " ": 4
+        " ": 4,
+        "\ue121": -8,
+        "\ue122": -169
       }
     },
     {
@@ -13,6 +15,24 @@
       "ascent": 8,
       "chars": [
         "\ue120"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "odyssey:gui/weapon_parts/workbench.png",
+      "height": 222,
+      "ascent": 13,
+      "chars": [
+        "\ue123"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "odyssey:gui/weapon_parts/review.png",
+      "height": 222,
+      "ascent": 13,
+      "chars": [
+        "\ue124"
       ]
     }
   ]

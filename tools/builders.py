@@ -448,6 +448,31 @@ def build_weapons() -> FileMap:
 # Registry of all builder targets
 # ---------------------------------------------------------------------------
 
+def build_weapon_review() -> FileMap:
+    """Select the normal weapon layers for a display-only oversized copy."""
+    weapons = build_weapons()
+    cases = []
+    for weapon, parts in C.COMPOSITE_WEAPON_PARTS.items():
+        if all(len(options) == 1 for options in parts):
+            continue
+        for material in C.WEAPON_MATERIALS:
+            model = f"{material}_{weapon}"
+            source = weapons[f"assets/{NS}/items/{model}.json"]["model"]
+            cases.append({"when": f"{NS}:{model}", "model": source})
+    return {
+        f"assets/{NS}/items/ui/weapon_part_review.json": {
+            "oversized_in_gui": True,
+            "model": {
+                "type": "minecraft:select",
+                "property": "minecraft:custom_model_data",
+                "index": 6,
+                "cases": cases,
+                "fallback": {"type": "minecraft:model", "model": "minecraft:item/iron_sword"},
+            },
+        }
+    }
+
+
 TARGETS: dict[str, Callable[[], FileMap]] = {
     "generic": build_generic,
     "fish": build_fish,
@@ -457,6 +482,7 @@ TARGETS: dict[str, Callable[[], FileMap]] = {
     "tools": build_tools,
     "armor": build_armor,
     "weapons": build_weapons,
+    "weapon_review": build_weapon_review,
 }
 
 
