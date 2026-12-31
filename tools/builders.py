@@ -473,6 +473,41 @@ def build_weapon_review() -> FileMap:
     }
 
 
+def build_potions() -> FileMap:
+    """Generate the existing bottle-and-cap selectors and their layer models."""
+    files: FileMap = {}
+    models = f"assets/{NS}/models/item/misc"
+    items = f"assets/{NS}/items"
+    tint = [{"type": "minecraft:potion", "default": -13083194}]
+
+    def layer(name: str, tinted: bool) -> dict:
+        model = {"type": "minecraft:model", "model": f"{NS}:item/misc/alchemy_potion/{name}"}
+        if tinted:
+            model["tints"] = tint
+        return model
+
+    selectors = []
+    for index, names in ((1, C.POTION_BOTTLES), (2, C.POTION_CAPS)):
+        tinted = index == 1
+        selectors.append({
+            "type": "minecraft:select",
+            "cases": [{"model": layer(name, tinted), "when": name} for name in names],
+            "fallback": layer(names[0], tinted),
+            "property": "minecraft:custom_model_data",
+            "index": index,
+        })
+        for name in names:
+            texture = f"{NS}:item/misc/{name}"
+            files[f"{models}/alchemy_potion/{name}.json"] = {
+                "parent": "minecraft:item/generated",
+                "textures": {"layer0": f"{texture}_overlay", "layer1": texture}
+                if tinted else {"layer0": texture},
+            }
+
+    files[f"{items}/alchemy_potion.json"] = {"model": {"type": "minecraft:composite", "models": selectors}}
+    return files
+
+
 TARGETS: dict[str, Callable[[], FileMap]] = {
     "generic": build_generic,
     "fish": build_fish,
@@ -483,6 +518,7 @@ TARGETS: dict[str, Callable[[], FileMap]] = {
     "armor": build_armor,
     "weapons": build_weapons,
     "weapon_review": build_weapon_review,
+    "potions": build_potions,
 }
 
 

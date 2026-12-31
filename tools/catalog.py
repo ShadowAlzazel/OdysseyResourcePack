@@ -468,3 +468,36 @@ GENERIC_MODELS_ONLY = [
     "scroll_open",
     "scroll_closed",
 ]
+
+
+# Potion appearance layers. The first item in each list is the legacy fallback.
+POTION_BOTTLES = [
+    "potion_bottle",
+    "volumetric_bottle",
+    "square_bottle",
+    "concoction_bottle",
+    "conical_bottle",
+    "pearshape_bottle",
+    "tonic_bottle",
+    "dairyshape_bottle",
+    "round_bottle",
+    "oil_bottle",
+    "heart_bottle",
+    "potent_bottle",
+    "compact_bottle",
+    "standard_bottle",
+    "aura_bottle",
+]
+POTION_CAPS = [
+    "potion_cap",
+    "tall_cap",
+    "short_cap",
+    "diamond_cap",
+    "skull_cap",
+    "ring_cap",
+    "screw_cap",
+    "splash_cap",
+    "lingering_cap",
+    "fuse_cap",
+    "valve_cap",
+]
