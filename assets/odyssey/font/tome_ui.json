@@ -11,7 +11,7 @@
     {
       "type": "bitmap",
       "file": "odyssey:gui/tome/writing_desk.png",
-      "height": 90,
+      "height": 108,
       "ascent": 13,
       "chars": [
         "\ue102"
