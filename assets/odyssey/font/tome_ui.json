@@ -1,0 +1,75 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\ue100": -8,
+        "\ue101": -169,
+        " ": 4
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "odyssey:gui/tome/writing_desk.png",
+      "height": 90,
+      "ascent": 13,
+      "chars": [
+        "\ue102"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "odyssey:item/generic/tome_of_discharge.png",
+      "height": 48,
+      "ascent": 8,
+      "chars": [
+        "\ue110"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "odyssey:item/generic/tome_of_promotion.png",
+      "height": 48,
+      "ascent": 8,
+      "chars": [
+        "\ue111"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "odyssey:item/generic/tome_of_imitation.png",
+      "height": 48,
+      "ascent": 8,
+      "chars": [
+        "\ue112"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "odyssey:item/generic/tome_of_expenditure.png",
+      "height": 48,
+      "ascent": 8,
+      "chars": [
+        "\ue113"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "odyssey:item/generic/tome_of_avarice.png",
+      "height": 48,
+      "ascent": 8,
+      "chars": [
+        "\ue114"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "odyssey:item/generic/tome_of_harmony.png",
+      "height": 48,
+      "ascent": 8,
+      "chars": [
+        "\ue115"
+      ]
+    }
+  ]
+}

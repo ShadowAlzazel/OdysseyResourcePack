@@ -153,5 +153,14 @@
 
     "trim_pattern.odyssey.alpine": "Alpine Armor Trim",
     "trim_pattern.odyssey.imperial": "Imperial Armor Trim",
-    "trim_pattern.odyssey.leaf": "Leaf Armor Trim"
+    "trim_pattern.odyssey.leaf": "Leaf Armor Trim",
+    "odyssey.ui.tome.desk": "\ue100\ue102\ue101",
+    "odyssey.ui.tome.preview.discharge": "\ue110\n \n \n \n \n ",
+    "odyssey.ui.tome.preview.promotion": "\ue111\n \n \n \n \n ",
+    "odyssey.ui.tome.preview.imitation": "\ue112\n \n \n \n \n ",
+    "odyssey.ui.tome.preview.expenditure": "\ue113\n \n \n \n \n ",
+    "odyssey.ui.tome.preview.avarice": "\ue114\n \n \n \n \n ",
+    "odyssey.ui.tome.preview.harmony": "\ue115\n \n \n \n \n ",
+    "odyssey.ui.tome.title": "Tome Enchanting",
+    "odyssey.ui.tome.unskinned_title": ""
 }
