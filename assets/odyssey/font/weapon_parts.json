@@ -1,0 +1,19 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        " ": 4
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "odyssey:gui/weapon_parts/folio.png",
+      "height": 42,
+      "ascent": 8,
+      "chars": [
+        "\ue120"
+      ]
+    }
+  ]
+}

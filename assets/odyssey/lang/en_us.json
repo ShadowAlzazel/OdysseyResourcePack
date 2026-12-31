@@ -167,5 +167,6 @@
     "odyssey.ui.tome.smith.title": "Tome Smithing",
     "odyssey.ui.tome.smith.fallback": "",
     "odyssey.ui.tome.preview.extraction": "\ue116\n \n \n \n \n \n \n ",
-    "odyssey.ui.tome.preview.replication": "\ue117\n \n \n \n \n \n \n "
+    "odyssey.ui.tome.preview.replication": "\ue117\n \n \n \n \n \n \n ",
+    "odyssey.ui.weapon_parts.folio": "\ue120\n \n \n \n \n "
 }
