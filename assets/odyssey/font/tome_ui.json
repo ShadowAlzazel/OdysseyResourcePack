@@ -30,6 +30,15 @@
         "\ue114",
         "\ue115"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "odyssey:gui/tome/smithing_desk.png",
+      "height": 90,
+      "ascent": 13,
+      "chars": [
+        "\ue103"
+      ]
     }
   ]
 }

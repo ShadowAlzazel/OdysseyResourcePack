@@ -162,5 +162,8 @@
     "odyssey.ui.tome.preview.avarice": "\ue114\n \n \n \n \n \n \n ",
     "odyssey.ui.tome.preview.harmony": "\ue115\n \n \n \n \n \n \n ",
     "odyssey.ui.tome.title": "Tome Enchanting",
-    "odyssey.ui.tome.unskinned_title": ""
+    "odyssey.ui.tome.unskinned_title": "",
+    "odyssey.ui.tome.smith_desk": "\ue100\ue103\ue101",
+    "odyssey.ui.tome.smith.title": "Tome Smithing",
+    "odyssey.ui.tome.smith.fallback": ""
 }
