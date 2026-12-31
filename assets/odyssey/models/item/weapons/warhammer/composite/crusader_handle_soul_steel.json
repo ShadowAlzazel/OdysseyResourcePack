@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/warhammer/crusader_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/warhammer/crusader_handle_soul_steel"
+  }
+}

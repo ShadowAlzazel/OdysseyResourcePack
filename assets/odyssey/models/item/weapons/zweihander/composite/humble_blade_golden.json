@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/zweihander/humble_blade",
+  "textures": {
+    "layer0": "odyssey:item/weapon/zweihander/humble_blade_golden"
+  }
+}

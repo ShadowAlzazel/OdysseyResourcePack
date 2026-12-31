@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/poleaxe/fancy_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/poleaxe/fancy_handle_mithril"
+  }
+}

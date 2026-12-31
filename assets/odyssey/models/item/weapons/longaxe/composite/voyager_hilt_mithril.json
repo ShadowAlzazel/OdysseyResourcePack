@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/longaxe/voyager_hilt",
+  "textures": {
+    "layer0": "odyssey:item/weapon/longaxe/voyager_hilt_mithril"
+  }
+}

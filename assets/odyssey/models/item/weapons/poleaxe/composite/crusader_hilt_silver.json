@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/poleaxe/crusader_hilt",
+  "textures": {
+    "layer0": "odyssey:item/weapon/poleaxe/crusader_hilt_silver"
+  }
+}

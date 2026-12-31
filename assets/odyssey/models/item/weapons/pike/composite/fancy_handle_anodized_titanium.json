@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/pike/fancy_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/pike/fancy_handle_anodized_titanium"
+  }
+}

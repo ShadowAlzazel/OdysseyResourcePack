@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/pike/vandal_hilt",
+  "textures": {
+    "layer0": "odyssey:item/weapon/pike/vandal_hilt_copper"
+  }
+}

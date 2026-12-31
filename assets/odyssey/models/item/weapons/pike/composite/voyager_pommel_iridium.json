@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/pike/voyager_pommel",
+  "textures": {
+    "layer0": "odyssey:item/weapon/pike/voyager_pommel_iridium"
+  }
+}

@@ -11,6 +11,69 @@
               "model": "odyssey:item/weapons/pike/composite/blade_stone"
             },
             "when": "blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/crusader_blade_stone"
+            },
+            "when": "crusader_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/danger_blade_stone"
+            },
+            "when": "danger_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/fancy_blade_stone"
+            },
+            "when": "fancy_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/humble_blade_stone"
+            },
+            "when": "humble_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/imperial_blade_stone"
+            },
+            "when": "imperial_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/marauder_blade_stone"
+            },
+            "when": "marauder_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/seraph_blade_stone"
+            },
+            "when": "seraph_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/vandal_blade_stone"
+            },
+            "when": "vandal_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/voyager_blade_stone"
+            },
+            "when": "voyager_blade"
           }
         ],
         "fallback": {
@@ -29,6 +92,69 @@
               "model": "odyssey:item/weapons/pike/composite/handle_stone"
             },
             "when": "handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/crusader_handle_stone"
+            },
+            "when": "crusader_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/danger_handle_stone"
+            },
+            "when": "danger_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/fancy_handle_stone"
+            },
+            "when": "fancy_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/humble_handle_stone"
+            },
+            "when": "humble_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/imperial_handle_stone"
+            },
+            "when": "imperial_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/marauder_handle_stone"
+            },
+            "when": "marauder_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/seraph_handle_stone"
+            },
+            "when": "seraph_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/vandal_handle_stone"
+            },
+            "when": "vandal_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/voyager_handle_stone"
+            },
+            "when": "voyager_handle"
           }
         ],
         "fallback": {
@@ -47,6 +173,69 @@
               "model": "odyssey:item/weapons/pike/composite/hilt_stone"
             },
             "when": "hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/crusader_hilt_stone"
+            },
+            "when": "crusader_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/danger_hilt_stone"
+            },
+            "when": "danger_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/fancy_hilt_stone"
+            },
+            "when": "fancy_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/humble_hilt_stone"
+            },
+            "when": "humble_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/imperial_hilt_stone"
+            },
+            "when": "imperial_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/marauder_hilt_stone"
+            },
+            "when": "marauder_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/seraph_hilt_stone"
+            },
+            "when": "seraph_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/vandal_hilt_stone"
+            },
+            "when": "vandal_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/voyager_hilt_stone"
+            },
+            "when": "voyager_hilt"
           }
         ],
         "fallback": {
@@ -65,6 +254,69 @@
               "model": "odyssey:item/weapons/pike/composite/pommel_stone"
             },
             "when": "pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/crusader_pommel_stone"
+            },
+            "when": "crusader_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/danger_pommel_stone"
+            },
+            "when": "danger_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/fancy_pommel_stone"
+            },
+            "when": "fancy_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/humble_pommel_stone"
+            },
+            "when": "humble_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/imperial_pommel_stone"
+            },
+            "when": "imperial_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/marauder_pommel_stone"
+            },
+            "when": "marauder_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/seraph_pommel_stone"
+            },
+            "when": "seraph_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/vandal_pommel_stone"
+            },
+            "when": "vandal_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/voyager_pommel_stone"
+            },
+            "when": "voyager_pommel"
           }
         ],
         "fallback": {

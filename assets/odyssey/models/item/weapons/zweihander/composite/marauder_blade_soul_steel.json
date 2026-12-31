@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/zweihander/marauder_blade",
+  "textures": {
+    "layer0": "odyssey:item/weapon/zweihander/marauder_blade_soul_steel"
+  }
+}

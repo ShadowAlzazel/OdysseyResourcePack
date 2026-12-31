@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/poleaxe/imperial_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/poleaxe/imperial_handle_iridium"
+  }
+}

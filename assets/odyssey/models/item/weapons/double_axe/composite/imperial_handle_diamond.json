@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/double_axe/imperial_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/double_axe/imperial_handle_diamond"
+  }
+}

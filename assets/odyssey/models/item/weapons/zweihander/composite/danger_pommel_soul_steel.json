@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/zweihander/danger_pommel",
+  "textures": {
+    "layer0": "odyssey:item/weapon/zweihander/danger_pommel_soul_steel"
+  }
+}

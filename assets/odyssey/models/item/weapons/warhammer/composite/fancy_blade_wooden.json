@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/warhammer/fancy_blade",
+  "textures": {
+    "layer0": "odyssey:item/weapon/warhammer/fancy_blade_wooden"
+  }
+}

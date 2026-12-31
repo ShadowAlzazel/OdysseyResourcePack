@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/longaxe/vandal_blade",
+  "textures": {
+    "layer0": "odyssey:item/weapon/longaxe/vandal_blade_titanium"
+  }
+}

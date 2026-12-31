@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/halberd/marauder_pommel",
+  "textures": {
+    "layer0": "odyssey:item/weapon/halberd/marauder_pommel_iridium"
+  }
+}

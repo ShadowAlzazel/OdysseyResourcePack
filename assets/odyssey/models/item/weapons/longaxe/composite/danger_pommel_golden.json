@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/longaxe/danger_pommel",
+  "textures": {
+    "layer0": "odyssey:item/weapon/longaxe/danger_pommel_golden"
+  }
+}

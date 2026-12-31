@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/pike/danger_hilt",
+  "textures": {
+    "layer0": "odyssey:item/weapon/pike/danger_hilt_mithril"
+  }
+}

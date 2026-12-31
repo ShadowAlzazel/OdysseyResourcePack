@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/warhammer/danger_blade",
+  "textures": {
+    "layer0": "odyssey:item/weapon/warhammer/danger_blade_wooden"
+  }
+}

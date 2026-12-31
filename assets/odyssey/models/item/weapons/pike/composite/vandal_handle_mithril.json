@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/pike/vandal_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/pike/vandal_handle_mithril"
+  }
+}

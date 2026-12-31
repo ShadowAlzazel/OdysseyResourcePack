@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/poleaxe/seraph_hilt",
+  "textures": {
+    "layer0": "odyssey:item/weapon/poleaxe/seraph_hilt_crystal_alloy"
+  }
+}

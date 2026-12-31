@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/halberd/humble_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/halberd/humble_handle_soul_steel"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/longaxe/voyager_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/longaxe/voyager_handle_wooden"
+  }
+}

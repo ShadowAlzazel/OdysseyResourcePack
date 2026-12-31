@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/double_axe/fancy_pommel",
+  "textures": {
+    "layer0": "odyssey:item/weapon/double_axe/fancy_pommel_diamond"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/halberd/humble_hilt",
+  "textures": {
+    "layer0": "odyssey:item/weapon/halberd/humble_hilt_diamond"
+  }
+}

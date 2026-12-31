@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/halberd/voyager_pommel",
+  "textures": {
+    "layer0": "odyssey:item/weapon/halberd/voyager_pommel_copper"
+  }
+}

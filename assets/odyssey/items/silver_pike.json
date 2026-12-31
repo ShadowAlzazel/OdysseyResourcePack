@@ -11,6 +11,69 @@
               "model": "odyssey:item/weapons/pike/composite/blade_silver"
             },
             "when": "blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/crusader_blade_silver"
+            },
+            "when": "crusader_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/danger_blade_silver"
+            },
+            "when": "danger_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/fancy_blade_silver"
+            },
+            "when": "fancy_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/humble_blade_silver"
+            },
+            "when": "humble_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/imperial_blade_silver"
+            },
+            "when": "imperial_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/marauder_blade_silver"
+            },
+            "when": "marauder_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/seraph_blade_silver"
+            },
+            "when": "seraph_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/vandal_blade_silver"
+            },
+            "when": "vandal_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/voyager_blade_silver"
+            },
+            "when": "voyager_blade"
           }
         ],
         "fallback": {
@@ -29,6 +92,69 @@
               "model": "odyssey:item/weapons/pike/composite/handle_silver"
             },
             "when": "handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/crusader_handle_silver"
+            },
+            "when": "crusader_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/danger_handle_silver"
+            },
+            "when": "danger_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/fancy_handle_silver"
+            },
+            "when": "fancy_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/humble_handle_silver"
+            },
+            "when": "humble_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/imperial_handle_silver"
+            },
+            "when": "imperial_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/marauder_handle_silver"
+            },
+            "when": "marauder_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/seraph_handle_silver"
+            },
+            "when": "seraph_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/vandal_handle_silver"
+            },
+            "when": "vandal_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/voyager_handle_silver"
+            },
+            "when": "voyager_handle"
           }
         ],
         "fallback": {
@@ -47,6 +173,69 @@
               "model": "odyssey:item/weapons/pike/composite/hilt_silver"
             },
             "when": "hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/crusader_hilt_silver"
+            },
+            "when": "crusader_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/danger_hilt_silver"
+            },
+            "when": "danger_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/fancy_hilt_silver"
+            },
+            "when": "fancy_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/humble_hilt_silver"
+            },
+            "when": "humble_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/imperial_hilt_silver"
+            },
+            "when": "imperial_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/marauder_hilt_silver"
+            },
+            "when": "marauder_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/seraph_hilt_silver"
+            },
+            "when": "seraph_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/vandal_hilt_silver"
+            },
+            "when": "vandal_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/voyager_hilt_silver"
+            },
+            "when": "voyager_hilt"
           }
         ],
         "fallback": {
@@ -65,6 +254,69 @@
               "model": "odyssey:item/weapons/pike/composite/pommel_silver"
             },
             "when": "pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/crusader_pommel_silver"
+            },
+            "when": "crusader_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/danger_pommel_silver"
+            },
+            "when": "danger_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/fancy_pommel_silver"
+            },
+            "when": "fancy_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/humble_pommel_silver"
+            },
+            "when": "humble_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/imperial_pommel_silver"
+            },
+            "when": "imperial_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/marauder_pommel_silver"
+            },
+            "when": "marauder_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/seraph_pommel_silver"
+            },
+            "when": "seraph_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/vandal_pommel_silver"
+            },
+            "when": "vandal_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/pike/composite/voyager_pommel_silver"
+            },
+            "when": "voyager_pommel"
           }
         ],
         "fallback": {

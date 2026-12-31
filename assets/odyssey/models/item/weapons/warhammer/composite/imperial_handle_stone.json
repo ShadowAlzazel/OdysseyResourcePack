@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/warhammer/imperial_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/warhammer/imperial_handle_stone"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/halberd/marauder_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/halberd/marauder_handle_soul_steel"
+  }
+}

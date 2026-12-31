@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/zweihander/imperial_pommel",
+  "textures": {
+    "layer0": "odyssey:item/weapon/zweihander/imperial_pommel_iron"
+  }
+}

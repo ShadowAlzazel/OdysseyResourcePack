@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/poleaxe/voyager_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/poleaxe/voyager_handle_netherite"
+  }
+}

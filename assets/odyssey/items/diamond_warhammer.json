@@ -11,6 +11,69 @@
               "model": "odyssey:item/weapons/warhammer/composite/blade_diamond"
             },
             "when": "blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/crusader_blade_diamond"
+            },
+            "when": "crusader_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/danger_blade_diamond"
+            },
+            "when": "danger_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/fancy_blade_diamond"
+            },
+            "when": "fancy_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/humble_blade_diamond"
+            },
+            "when": "humble_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/imperial_blade_diamond"
+            },
+            "when": "imperial_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/marauder_blade_diamond"
+            },
+            "when": "marauder_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/seraph_blade_diamond"
+            },
+            "when": "seraph_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/vandal_blade_diamond"
+            },
+            "when": "vandal_blade"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/voyager_blade_diamond"
+            },
+            "when": "voyager_blade"
           }
         ],
         "fallback": {
@@ -29,6 +92,69 @@
               "model": "odyssey:item/weapons/warhammer/composite/handle_diamond"
             },
             "when": "handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/crusader_handle_diamond"
+            },
+            "when": "crusader_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/danger_handle_diamond"
+            },
+            "when": "danger_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/fancy_handle_diamond"
+            },
+            "when": "fancy_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/humble_handle_diamond"
+            },
+            "when": "humble_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/imperial_handle_diamond"
+            },
+            "when": "imperial_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/marauder_handle_diamond"
+            },
+            "when": "marauder_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/seraph_handle_diamond"
+            },
+            "when": "seraph_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/vandal_handle_diamond"
+            },
+            "when": "vandal_handle"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/voyager_handle_diamond"
+            },
+            "when": "voyager_handle"
           }
         ],
         "fallback": {
@@ -47,6 +173,69 @@
               "model": "odyssey:item/weapons/warhammer/composite/hilt_diamond"
             },
             "when": "hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/crusader_hilt_diamond"
+            },
+            "when": "crusader_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/danger_hilt_diamond"
+            },
+            "when": "danger_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/fancy_hilt_diamond"
+            },
+            "when": "fancy_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/humble_hilt_diamond"
+            },
+            "when": "humble_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/imperial_hilt_diamond"
+            },
+            "when": "imperial_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/marauder_hilt_diamond"
+            },
+            "when": "marauder_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/seraph_hilt_diamond"
+            },
+            "when": "seraph_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/vandal_hilt_diamond"
+            },
+            "when": "vandal_hilt"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/voyager_hilt_diamond"
+            },
+            "when": "voyager_hilt"
           }
         ],
         "fallback": {
@@ -65,6 +254,69 @@
               "model": "odyssey:item/weapons/warhammer/composite/pommel_diamond"
             },
             "when": "pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/crusader_pommel_diamond"
+            },
+            "when": "crusader_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/danger_pommel_diamond"
+            },
+            "when": "danger_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/fancy_pommel_diamond"
+            },
+            "when": "fancy_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/humble_pommel_diamond"
+            },
+            "when": "humble_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/imperial_pommel_diamond"
+            },
+            "when": "imperial_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/marauder_pommel_diamond"
+            },
+            "when": "marauder_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/seraph_pommel_diamond"
+            },
+            "when": "seraph_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/vandal_pommel_diamond"
+            },
+            "when": "vandal_pommel"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "odyssey:item/weapons/warhammer/composite/voyager_pommel_diamond"
+            },
+            "when": "voyager_pommel"
           }
         ],
         "fallback": {

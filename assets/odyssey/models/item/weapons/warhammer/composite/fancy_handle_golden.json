@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/warhammer/fancy_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/warhammer/fancy_handle_golden"
+  }
+}

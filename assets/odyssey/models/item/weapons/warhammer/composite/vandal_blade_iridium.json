@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/warhammer/vandal_blade",
+  "textures": {
+    "layer0": "odyssey:item/weapon/warhammer/vandal_blade_iridium"
+  }
+}

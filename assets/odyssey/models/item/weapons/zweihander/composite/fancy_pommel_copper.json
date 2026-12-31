@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/zweihander/fancy_pommel",
+  "textures": {
+    "layer0": "odyssey:item/weapon/zweihander/fancy_pommel_copper"
+  }
+}

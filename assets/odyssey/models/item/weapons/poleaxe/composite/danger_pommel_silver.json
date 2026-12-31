@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/poleaxe/danger_pommel",
+  "textures": {
+    "layer0": "odyssey:item/weapon/poleaxe/danger_pommel_silver"
+  }
+}

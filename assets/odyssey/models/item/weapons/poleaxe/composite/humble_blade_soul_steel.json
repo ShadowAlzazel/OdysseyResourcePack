@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/poleaxe/humble_blade",
+  "textures": {
+    "layer0": "odyssey:item/weapon/poleaxe/humble_blade_soul_steel"
+  }
+}

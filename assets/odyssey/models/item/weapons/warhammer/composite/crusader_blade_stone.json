@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/warhammer/crusader_blade",
+  "textures": {
+    "layer0": "odyssey:item/weapon/warhammer/crusader_blade_stone"
+  }
+}

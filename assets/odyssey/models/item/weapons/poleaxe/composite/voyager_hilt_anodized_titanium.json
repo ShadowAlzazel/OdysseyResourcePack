@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/poleaxe/voyager_hilt",
+  "textures": {
+    "layer0": "odyssey:item/weapon/poleaxe/voyager_hilt_anodized_titanium"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/pike/humble_hilt",
+  "textures": {
+    "layer0": "odyssey:item/weapon/pike/humble_hilt_anodized_titanium"
+  }
+}

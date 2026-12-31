@@ -132,11 +132,13 @@ WEAPON_PART_SETS = [
 ]
 
 ALL_BLADES = ["blade"] + [f"{s}_blade" for s in WEAPON_PART_SETS]
+ALL_HANDLES = ["handle"] + [f"{s}_handle" for s in WEAPON_PART_SETS]
 ALL_HILTS = ["hilt"] + [f"{s}_hilt" for s in WEAPON_PART_SETS]
 ALL_POMMELS = ["pommel"] + [f"{s}_pommel" for s in WEAPON_PART_SETS]
 
 _BASIC_PARTS = [["blade"], ["handle"], ["hilt"], ["pommel"]]
 _FULL_PARTS = [ALL_BLADES, ["handle"], ALL_HILTS, ALL_POMMELS]
+_POLEARM_PARTS = [ALL_BLADES, ALL_HANDLES, ALL_HILTS, ALL_POMMELS]
 
 # Composite weapons: weapon -> [blades, handles, hilts, pommels]
 # First entry in each slot list is the fallback part.
@@ -145,22 +147,22 @@ COMPOSITE_WEAPON_PARTS: dict[str, list[list[str]]] = {
     "claymore": _FULL_PARTS,
     "cutlass": _FULL_PARTS,
     "dagger": _FULL_PARTS,
-    "glaive": [ALL_BLADES, ["handle"], ALL_HILTS, ["pommel"]],
-    "halberd": _BASIC_PARTS,
+    "glaive": _POLEARM_PARTS,
+    "halberd": _POLEARM_PARTS,
     "katana": _FULL_PARTS,
     "kriegsmesser": _FULL_PARTS,
     "longsword": _FULL_PARTS,
     "kunai": _FULL_PARTS,
-    "longaxe": _BASIC_PARTS,
-    "poleaxe": _BASIC_PARTS,
+    "longaxe": _POLEARM_PARTS,
+    "poleaxe": _POLEARM_PARTS,
     "rapier": _FULL_PARTS,
     "saber": _FULL_PARTS,
     "scythe": _BASIC_PARTS,
     "sickle": _FULL_PARTS,
-    "warhammer": _BASIC_PARTS,
-    "zweihander": _BASIC_PARTS,
-    "pike": _BASIC_PARTS,
-    "double_axe": _BASIC_PARTS,
+    "warhammer": _POLEARM_PARTS,
+    "zweihander": _FULL_PARTS,
+    "pike": _POLEARM_PARTS,
+    "double_axe": _POLEARM_PARTS,
 }
 
 # Composite weapons that currently have trim layers generated

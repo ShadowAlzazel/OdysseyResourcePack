@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/halberd/crusader_blade",
+  "textures": {
+    "layer0": "odyssey:item/weapon/halberd/crusader_blade_silver"
+  }
+}

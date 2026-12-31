@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/halberd/seraph_hilt",
+  "textures": {
+    "layer0": "odyssey:item/weapon/halberd/seraph_hilt_titanium"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/longaxe/seraph_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/longaxe/seraph_handle_copper"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/poleaxe/marauder_pommel",
+  "textures": {
+    "layer0": "odyssey:item/weapon/poleaxe/marauder_pommel_stone"
+  }
+}

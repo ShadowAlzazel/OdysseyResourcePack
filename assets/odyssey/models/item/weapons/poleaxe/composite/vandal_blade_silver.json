@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/poleaxe/vandal_blade",
+  "textures": {
+    "layer0": "odyssey:item/weapon/poleaxe/vandal_blade_silver"
+  }
+}

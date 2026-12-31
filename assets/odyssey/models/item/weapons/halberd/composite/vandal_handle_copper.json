@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/halberd/vandal_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/halberd/vandal_handle_copper"
+  }
+}

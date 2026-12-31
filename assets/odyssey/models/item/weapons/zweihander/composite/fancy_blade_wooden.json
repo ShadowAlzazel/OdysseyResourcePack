@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/zweihander/fancy_blade",
+  "textures": {
+    "layer0": "odyssey:item/weapon/zweihander/fancy_blade_wooden"
+  }
+}

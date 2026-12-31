@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/pike/humble_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/pike/humble_handle_iridium"
+  }
+}

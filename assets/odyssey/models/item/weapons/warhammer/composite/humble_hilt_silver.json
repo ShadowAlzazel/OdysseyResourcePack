@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/warhammer/humble_hilt",
+  "textures": {
+    "layer0": "odyssey:item/weapon/warhammer/humble_hilt_silver"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/glaive/voyager_pommel",
+  "textures": {
+    "layer0": "odyssey:item/weapon/glaive/voyager_pommel_titanium"
+  }
+}

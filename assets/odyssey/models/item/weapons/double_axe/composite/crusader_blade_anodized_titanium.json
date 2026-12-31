@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/double_axe/crusader_blade",
+  "textures": {
+    "layer0": "odyssey:item/weapon/double_axe/crusader_blade_anodized_titanium"
+  }
+}

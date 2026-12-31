@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/halberd/imperial_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/halberd/imperial_handle_titanium"
+  }
+}

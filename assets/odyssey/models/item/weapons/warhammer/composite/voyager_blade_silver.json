@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/warhammer/voyager_blade",
+  "textures": {
+    "layer0": "odyssey:item/weapon/warhammer/voyager_blade_silver"
+  }
+}

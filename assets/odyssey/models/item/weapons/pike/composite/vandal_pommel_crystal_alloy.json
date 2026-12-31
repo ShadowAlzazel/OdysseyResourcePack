@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/pike/vandal_pommel",
+  "textures": {
+    "layer0": "odyssey:item/weapon/pike/vandal_pommel_crystal_alloy"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/longaxe/fancy_handle",
+  "textures": {
+    "layer0": "odyssey:item/weapon/longaxe/fancy_handle_netherite"
+  }
+}

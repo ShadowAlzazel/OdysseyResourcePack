@@ -1,0 +1,6 @@
+{
+  "parent": "odyssey:item/weapons/zweihander/voyager_blade",
+  "textures": {
+    "layer0": "odyssey:item/weapon/zweihander/voyager_blade_diamond"
+  }
+}
