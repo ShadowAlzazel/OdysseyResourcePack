@@ -19,55 +19,15 @@
     },
     {
       "type": "bitmap",
-      "file": "odyssey:item/generic/tome_of_discharge.png",
-      "height": 48,
+      "file": "odyssey:gui/tome/confirmation_cards.png",
+      "height": 64,
       "ascent": 8,
       "chars": [
-        "\ue110"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "odyssey:item/generic/tome_of_promotion.png",
-      "height": 48,
-      "ascent": 8,
-      "chars": [
-        "\ue111"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "odyssey:item/generic/tome_of_imitation.png",
-      "height": 48,
-      "ascent": 8,
-      "chars": [
-        "\ue112"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "odyssey:item/generic/tome_of_expenditure.png",
-      "height": 48,
-      "ascent": 8,
-      "chars": [
-        "\ue113"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "odyssey:item/generic/tome_of_avarice.png",
-      "height": 48,
-      "ascent": 8,
-      "chars": [
-        "\ue114"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "odyssey:item/generic/tome_of_harmony.png",
-      "height": 48,
-      "ascent": 8,
-      "chars": [
+        "\ue110",
+        "\ue111",
+        "\ue112",
+        "\ue113",
+        "\ue114",
         "\ue115"
       ]
     }
