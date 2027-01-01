@@ -5,6 +5,7 @@ Replaces the old zip-pack.bat + get-pack-hash.bat scripts. Packs assets/,
 pack.mcmeta, pack.png, and README.md deterministically (sorted paths + fixed
 timestamp so the same inputs always give the same SHA-1 for OdysseyAssets.kt).
 
+Compacts JSON inside the ZIP while leaving the source files formatted.
 Refuses to build if any Python/batch scripts are left inside assets/.
 
 USAGE
@@ -25,7 +26,8 @@ TOP_LEVEL_FILES = ["pack.mcmeta", "pack.png", "README.md"]
 FORBIDDEN_SUFFIXES = {".py", ".pyc", ".bat"}
 FORBIDDEN_FILENAMES = {"_block_atlas.txt"}
 FORBIDDEN_DIRS = {"__pycache__"}
-TEXT_SUFFIXES = {".json", ".mcmeta", ".md", ".txt", ".properties", ".fsh", ".vsh"}
+JSON_SUFFIXES = {".json", ".mcmeta"}
+TEXT_SUFFIXES = {".md", ".txt", ".properties", ".fsh", ".vsh"}
 FIXED_TIME = (2020, 1, 1, 0, 0, 0)
 
 
@@ -61,7 +63,7 @@ def pack_files() -> list[Path]:
 def check_json(files: list[Path]) -> list[str]:
     errors: list[str] = []
     for path in files:
-        if path.suffix in (".json", ".mcmeta"):
+        if path.suffix.lower() in JSON_SUFFIXES:
             try:
                 json.loads(path.read_text(encoding="utf-8-sig"))
             except (ValueError, UnicodeDecodeError) as exc:
@@ -69,9 +71,14 @@ def check_json(files: list[Path]) -> list[str]:
     return errors
 
 
-def _read_normalized_bytes(path: Path) -> bytes:
+def _read_pack_bytes(path: Path) -> bytes:
+    suffix = path.suffix.lower()
+    if suffix in JSON_SUFFIXES:
+        value = json.loads(path.read_text(encoding="utf-8-sig"))
+        return json.dumps(value, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+
     data = path.read_bytes()
-    if path.suffix.lower() in TEXT_SUFFIXES:
+    if suffix in TEXT_SUFFIXES:
         return data.replace(b"\r\n", b"\n")
     return data
 
@@ -82,7 +89,7 @@ def build_zip(files: list[Path], out: Path) -> None:
             info = zipfile.ZipInfo(path.relative_to(ROOT).as_posix(), FIXED_TIME)
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o644 << 16
-            zf.writestr(info, _read_normalized_bytes(path))
+            zf.writestr(info, _read_pack_bytes(path))
 
 
 def sha1(path: Path) -> str:
@@ -108,7 +115,7 @@ def main() -> int:
 
     files = pack_files()
     errors = check_json(files)
-    checked = sum(1 for p in files if p.suffix in (".json", ".mcmeta"))
+    checked = sum(1 for p in files if p.suffix.lower() in JSON_SUFFIXES)
     print(f"Checked {checked} JSON/.mcmeta files: {len(errors)} errors")
     for err in errors:
         print(f"  {err}")
