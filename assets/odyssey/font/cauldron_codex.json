@@ -1,0 +1,57 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\ue160": -8,
+        "\ue162": -169,
+        "\ue180": -1,
+        "\ue190": -18,
+        "\ue181": 17,
+        "\ue191": -36,
+        "\ue182": 35,
+        "\ue192": -54,
+        "\ue183": 53,
+        "\ue193": -72,
+        "\ue184": 71,
+        "\ue194": -90,
+        "\ue185": 89,
+        "\ue195": -108,
+        "\ue186": 107,
+        "\ue196": -126,
+        "\ue187": 125,
+        "\ue197": -144,
+        "\ue188": 143,
+        "\ue198": -162,
+        "\ue163": -161
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "odyssey:gui/alchemy/codex.png",
+      "height": 108,
+      "ascent": 13,
+      "chars": [
+        "\ue161"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "odyssey:gui/alchemy/codex_slot_frames.png",
+      "height": 108,
+      "ascent": 13,
+      "chars": [
+        "\ue170\ue171\ue172\ue173\ue174"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "odyssey:gui/alchemy/codex_sections.png",
+      "height": 108,
+      "ascent": 13,
+      "chars": [
+        "\ue164\ue165\ue166"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:item/generated",
+  "gui_light": "front",
+  "textures": {
+    "layer0": "odyssey:item/weapon/longsword/hilt_iron"
+  },
+  "display": {
+    "gui": {
+      "translation": [
+        2,
+        2,
+        0
+      ],
+      "scale": [
+        2,
+        2,
+        1
+      ]
+    }
+  }
+}

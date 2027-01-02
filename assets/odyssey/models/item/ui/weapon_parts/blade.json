@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:item/generated",
+  "gui_light": "front",
+  "textures": {
+    "layer0": "odyssey:item/weapon/longsword/blade_iron"
+  },
+  "display": {
+    "gui": {
+      "translation": [
+        -3,
+        -3,
+        0
+      ],
+      "scale": [
+        2,
+        2,
+        1
+      ]
+    }
+  }
+}
