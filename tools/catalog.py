@@ -290,6 +290,7 @@ GENERIC_ITEMS = [
     "soul_quartz",
     "soul_steel_ingot",
     "spectreglass",
+    "spectreglass_chisel",
     "sulfur_powder",
     "titanium_ingot",
     "warden_entrails",
